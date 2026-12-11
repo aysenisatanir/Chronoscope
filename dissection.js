@@ -32,6 +32,17 @@ const dissection = {
 const atlasButton =
     document.getElementById("temporalAtlasButton");
 
+    const motionEchoButton =
+    document.getElementById("motionEchoButton");
+
+
+function setObservationButtons(isAvailable) {
+
+    atlasButton.disabled = !isAvailable;
+
+    motionEchoButton.disabled = !isAvailable;
+
+}
 
 // ─────────────────────────────────────
 // 01 / MEDIA SYNCHRONIZATION
@@ -373,7 +384,7 @@ async function generateTemporalAtlas() {
 
     dissection.isRunning = true;
 
-    atlasButton.disabled = true;
+    setObservationButtons(false);
 
     const metadata = observation.metadata;
 
@@ -505,7 +516,7 @@ async function generateTemporalAtlas() {
 
             dissection.isRunning = false;
 
-            atlasButton.disabled = !observation.isReady;
+            setObservationButtons(observation.isReady);
 
         }
 
@@ -532,7 +543,9 @@ instrument.sourceVideo.addEventListener(
 
     () => {
 
-        atlasButton.disabled = dissection.isRunning;
+        setObservationButtons(
+    observation.isReady && !dissection.isRunning
+);
 
     }
 
@@ -546,7 +559,7 @@ instrument.videoInput.addEventListener("change", () => {
 
     }
 
-    atlasButton.disabled = true;
+    setObservationButtons(false);
 
 });
 
@@ -558,7 +571,7 @@ instrument.sourceVideo.addEventListener("error", () => {
 
     }
 
-    atlasButton.disabled = true;
+    setObservationButtons(false);
 
 });
 
