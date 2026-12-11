@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!--
+    CHRONOSCOPE
+    The Curiosity Lab / Experiment 001
+
+    Time is not only measured.
+    It can be observed.
+
+    MODULE: Application Anatomy
+    BUILD: 0.1.0
+-->
+
+<head>
+
+    <!-- 00 / DOCUMENT CONFIGURATION -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chronoscope — An Instrument for Time</title>
+
+    <meta name="description"
+          content="An experimental instrument for observing time and motion.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- 01 / INSTRUMENT IDENTITY -->
+
+    <header class="instrument-header">
+        <span>THE CURIOSITY LAB / EXP.001</span>
+        <span>BUILD 0.1.0</span>
+    </header>
+
+
+    <main class="instrument-workspace">
+
+        <section class="instrument-introduction">
+
+            <span class="instrument-label">
+                EXPERIMENTAL TEMPORAL INSTRUMENT
+            </span>
+
+            <h1>CHRONOSCOPE<span>.</span></h1>
+
+            <p>
+                Time is not only measured.
+                It can be observed.
+            </p>
+
+        </section>
+
+
+        <!-- 02 / OBSERVATION CHAMBERS -->
+
+        <section class="observation-chambers">
+
+            <!-- CHAMBER A / Original temporal source -->
+
+            <article class="chamber source-chamber">
+
+                <header class="chamber-header">
+                    <span>01 / SOURCE</span>
+                    <span>INPUT</span>
+                </header>
+
+                <div class="chamber-viewport" id="sourceViewport">
+
+                    <div class="empty-state" id="sourcePlaceholder">
+
+                        <span class="instrument-symbol">+</span>
+
+                        <h2>Load a fragment of time.</h2>
+                        <p>Select a video to begin observation.</p>
+
+                    </div>
+
+                    <input type="file"
+                           id="videoInput"
+                           accept="video/*"
+                           hidden>
+
+                    <video id="sourceVideo"
+                           controls
+                           playsinline
+                           hidden>
+                    </video>
+
+                </div>
+
+                <div class="source-controls">
+
+                    <label class="instrument-button" for="videoInput">
+                        Load video
+                    </label>
+
+                    <span id="sourceMetadata">
+                        No source loaded.
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- CHAMBER B / Reconstructed temporal output -->
+
+            <article class="chamber output-chamber">
+
+                <header class="chamber-header">
+                    <span>02 / TEMPORAL OUTPUT</span>
+                    <span>ANALYSIS</span>
+                </header>
+
+                <div class="chamber-viewport">
+
+                    <div class="empty-state" id="outputPlaceholder">
+
+                        <span class="instrument-symbol">◎</span>
+
+                        <h2>Time awaits observation.</h2>
+                        <p>No temporal reconstruction generated.</p>
+
+                    </div>
+
+                    <canvas id="temporalCanvas" hidden></canvas>
+
+                </div>
+
+                <div class="chamber-metadata" id="outputMetadata">
+                    Awaiting analysis.
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- 03 / TEMPORAL ANALYSIS MODULES -->
+
+        <section class="analysis-deck">
+
+            <h2 class="instrument-label">OBSERVATION METHODS</h2>
+
+            <div class="module-controls">
+
+                <button id="motionEchoButton" disabled>
+                    01 / Motion Echo
+                </button>
+
+                <button id="timeSliceButton" disabled>
+                    02 / Time Slice
+                </button>
+
+                <button id="motionFieldButton" disabled>
+                    03 / Motion Field
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 04 / INSTRUMENT TELEMETRY -->
+
+    <footer class="instrument-footer">
+
+        <div class="system-status">
+
+            <span class="status-indicator"></span>
+            <span id="statusText" role="status">SYSTEM READY</span>
+
+        </div>
+
+        <span>LOCAL PROCESSING / NO UPLOADS</span>
+
+    </footer>
+
+</body>
+
+</html>
