@@ -1,0 +1,12 @@
+# CHRONOSCOPE / Local experimental material
+
+# Source videos
+*.mp4
+*.webm
+*.mov
+*.avi
+
+# Local environment
+.vscode/
+Thumbs.db
+.DS_Store
