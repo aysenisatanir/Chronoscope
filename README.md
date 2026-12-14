@@ -5,6 +5,8 @@
 
 *Time is not only measured. It can be observed.*
 
+[Launch the instrument](https://aysenisatanir.github.io/Chronoscope/) · Active development
+
 ---
 
 ## The experiment
