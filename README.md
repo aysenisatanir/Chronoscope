@@ -9,6 +9,28 @@
 
 ---
 
+## Observation gallery
+
+### 00 / Temporal dissection
+
+![Temporal Atlas](assets/temporal-atlas.png)
+
+*An event separated into observable moments.*
+
+### 01 / Motion reconstruction
+
+![Motion Echo](assets/motion-echo.png)
+
+*Different moments reconstructed on a single surface.*
+
+### 02 / Particle dynamics
+
+![Particle Echo](assets/particle-echo.png)
+
+*The temporal signature of a transient event.*
+
+---
+
 ## The experiment
 
 A microscope reveals structures hidden in space.
